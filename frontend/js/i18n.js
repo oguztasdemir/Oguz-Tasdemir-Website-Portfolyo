@@ -1035,7 +1035,7 @@ window.CERTIFICATES_CATALOG = [
   {
     id: "turkcell-prompt-engineering",
     img: "assets/certificates/turkcell-prompt-muhendisligi.png",
-    verifyUrl: null,
+    verifyUrl: "https://gelecegiyazanlar.turkcell.com.tr/sertifika/e0b55eb1ca3c4e35a63ade311c08d9a4",
     issuerKey: "cert_11_issuer",
     titleKey: "cert_11_title",
     fullTitleKey: "cert_11_full_title",
@@ -1059,7 +1059,7 @@ window.CERTIFICATES_CATALOG = [
   {
     id: "turkcell-python-prog-401",
     img: "assets/certificates/turkcell-python-programlama-401.png",
-    verifyUrl: null,
+    verifyUrl: "https://gelecegiyazanlar.turkcell.com.tr/sertifika/f1dcaa651d3947fe8e76dddb7223ebf0",
     issuerKey: "cert_12_issuer",
     titleKey: "cert_12_title",
     fullTitleKey: "cert_12_full_title",
@@ -1083,7 +1083,7 @@ window.CERTIFICATES_CATALOG = [
   {
     id: "turkcell-python-prog-301",
     img: "assets/certificates/turkcell-python-programlama-301.png",
-    verifyUrl: null,
+    verifyUrl: "https://gelecegiyazanlar.turkcell.com.tr/sertifika/50818f4fd84d41a6a2e2132c5fb27360",
     issuerKey: "cert_13_issuer",
     titleKey: "cert_13_title",
     fullTitleKey: "cert_13_full_title",
@@ -1107,7 +1107,7 @@ window.CERTIFICATES_CATALOG = [
   {
     id: "turkcell-python-prog-201",
     img: "assets/certificates/turkcell-python-programlama-201.png",
-    verifyUrl: null,
+    verifyUrl: "https://gelecegiyazanlar.turkcell.com.tr/sertifika/5377dedba44b4b1e8f932327ce7691ff",
     issuerKey: "cert_14_issuer",
     titleKey: "cert_14_title",
     fullTitleKey: "cert_14_full_title",
@@ -1131,7 +1131,7 @@ window.CERTIFICATES_CATALOG = [
   {
     id: "turkcell-python-prog-101",
     img: "assets/certificates/turkcell-python-programlama-101.png",
-    verifyUrl: null,
+    verifyUrl: "https://gelecegiyazanlar.turkcell.com.tr/sertifika/e7f018b3b182422ab38c7bab43cd88fe",
     issuerKey: "cert_15_issuer",
     titleKey: "cert_15_title",
     fullTitleKey: "cert_15_full_title",
@@ -1155,7 +1155,7 @@ window.CERTIFICATES_CATALOG = [
   {
     id: "turkcell-python-201",
     img: "assets/certificates/turkcell-python-201.png",
-    verifyUrl: null,
+    verifyUrl: "https://gelecegiyazanlar.turkcell.com.tr/sertifika/e92234808b454c3783fc601c2ff4e90a",
     issuerKey: "cert_16_issuer",
     titleKey: "cert_16_title",
     fullTitleKey: "cert_16_full_title",
@@ -1179,7 +1179,7 @@ window.CERTIFICATES_CATALOG = [
   {
     id: "turkcell-python-101",
     img: "assets/certificates/turkcell-python-101.png",
-    verifyUrl: null,
+    verifyUrl: "https://gelecegiyazanlar.turkcell.com.tr/sertifika/712114ebceec4fac8540cba1c734b949",
     issuerKey: "cert_17_issuer",
     titleKey: "cert_17_title",
     fullTitleKey: "cert_17_full_title",
