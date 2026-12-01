@@ -28,11 +28,11 @@ const I18N_DICTIONARY = {
     hero_desc: "Bu platform; geliştirdiğim projeleri, çözülen gerçek saha problemlerini, düşük seviyeli donanım protokollerini ve otonom yapay zeka ajanlarını teknik şeffaflıkla sunan interaktif bir çalışma konsoludur. Geliştirilen yeni projeler ve sistem mimarileri düzenli olarak buraya dahil edilir.",
     hero_btn_projects: "Projeleri Keşfet",
     hero_btn_about: "Gelişim Hikayesi & Biyografi",
-    hero_btn_certs: "Sertifikalarım (10 Belge)",
+    hero_btn_certs: "Sertifikalarım (17 Belge)",
 
     // Telemetri Şeridi
     telemetry_projects_lbl: "Geliştirilen Proje",
-    telemetry_certs_val: "10 Belge",
+    telemetry_certs_val: "17 Belge",
     telemetry_certs_lbl: "Yapay Zeka & Fintek Sertifikası",
     telemetry_status_val: "Aktif",
     telemetry_status_lbl: "Saha & Üretim Dağıtımı",
@@ -65,7 +65,7 @@ const I18N_DICTIONARY = {
     home_certs_tag: "📜 Doğrulanmış Yetkinlikler",
     home_certs_title: "Akredite Sertifikalar & Başarı Belgeleri",
     home_certs_subtitle: "Üretken yapay zeka ajanları, büyük dil modelleri (Anthropic Claude, Gemini), veri bilimi (48 saatlik yaz okulu), makine öğrenmesi ve finansal teknolojiler alanlarında tamamladığım 10 akredite belge. Sağa-sola kaydırarak veya kartlara tıklayarak inceleyebilirsiniz.",
-    btn_view_all_certs: "Tümünü Gör (10 Belge)",
+    btn_view_all_certs: "Tümünü Gör (17 Belge)",
 
     // Projeler Görünümü
     projects_view_title: "Projeler & Sistem Mimarileri",
@@ -185,7 +185,7 @@ const I18N_DICTIONARY = {
     // Sertifikalar Görünümü
     certs_page_title: "Eğitimler & Yetkinlik Sertifikaları",
     certs_page_counter: "10 Doğrulanmış Kayıt",
-    certs_page_desc: "Üretken yapay zeka ve LLM mimarileri (BTK Akademi, TRAI, AWS, Google), uygulamalı veri bilimi ve makine öğrenmesi (Coderspace 48 Saat Yaz Okulu, Udemy 21.5 Saat Python & AI), finansal teknolojiler (FIN-E Summit — Borsa İstanbul & Param) ve algoritmik programlama (İMÜ & GDSC, TİM İnovaTİM) alanlarında tamamladığım 10 doğrulanmış sertifika ve başarı belgesi. Sertifika numaraları, eğitmen bilgileri ve kazanılan teknik yetkinlikler kartlarda detaylandırılmıştır; belgeleri tam ekran incelemek için kartların üzerine tıklayabilirsiniz.",
+    certs_page_desc: "Üretken yapay zeka ve LLM mimarileri (BTK Akademi, TRAI, AWS, Google), uygulamalı veri bilimi ve makine öğrenmesi (Coderspace 48 Saat Yaz Okulu, Udemy 21.5 Saat Python & AI), finansal teknolojiler (FIN-E Summit — Borsa İstanbul & Param) ve algoritmik programlama (İMÜ & GDSC, TİM İnovaTİM) alanlarında tamamladığım 17 doğrulanmış sertifika ve başarı belgesi. Sertifika numaraları, eğitmen bilgileri ve kazanılan teknik yetkinlikler kartlarda detaylandırılmıştır; belgeleri tam ekran incelemek için kartların üzerine tıklayabilirsiniz.",
     certs_zoom_hint: "Büyütmek için tıkla",
     cert_modal_default_title: "Sertifika Önizleme",
     cert_verify_btn: "Resmi Doğrulama ↗",
@@ -380,11 +380,11 @@ const I18N_DICTIONARY = {
     hero_desc: "This platform is an interactive engineering workstation showcasing my software projects, real-world solutions, low-level hardware protocols, and autonomous AI agents with technical transparency. New systems and architectures are continuously integrated here.",
     hero_btn_projects: "Explore Projects",
     hero_btn_about: "Growth Story & Biography",
-    hero_btn_certs: "My Certificates (10 Credentials)",
+    hero_btn_certs: "My Certificates (17 Credentials)",
 
     // Telemetry Ribbon
     telemetry_projects_lbl: "Engineered Projects",
-    telemetry_certs_val: "10 Credentials",
+    telemetry_certs_val: "17 Credentials",
     telemetry_certs_lbl: "AI & FinTech Certifications",
     telemetry_status_val: "Active",
     telemetry_status_lbl: "Production & Field Deployment",
@@ -417,7 +417,7 @@ const I18N_DICTIONARY = {
     home_certs_tag: "📜 Verified Credentials",
     home_certs_title: "Accredited Certificates & Credentials",
     home_certs_subtitle: "10 accredited credentials completed across generative AI agents, large language models (Anthropic Claude, Gemini), data science (48-hour summer school), machine learning, and FinTech. Scroll horizontally or click any card to inspect.",
-    btn_view_all_certs: "View All (10 Credentials)",
+    btn_view_all_certs: "View All (17 Credentials)",
 
     // Projects View
     projects_view_title: "Projects & System Architectures",
@@ -537,7 +537,7 @@ const I18N_DICTIONARY = {
     // Certificates View
     certs_page_title: "Education & Accredited Certificates",
     certs_page_counter: "10 Verified Credentials",
-    certs_page_desc: "10 verified certificates and achievement credentials spanning Generative AI & LLM Architectures (BTK Academy, TRAI, AWS, Google), Applied Data Science & Machine Learning (Coderspace 48-Hour Summer School, Udemy 21.5-Hour Python & AI), Financial Technologies (FIN-E Summit — Borsa Istanbul & Param), and Algorithmic Programming (IMU & GDSC, TIM InovaTIM). Credential IDs, instructors, and technical competencies are detailed on each card; click any card to inspect the full-resolution document.",
+    certs_page_desc: "17 verified certificates and achievement credentials spanning Generative AI & LLM Architectures (BTK Academy, TRAI, AWS, Google), Applied Data Science & Machine Learning (Coderspace 48-Hour Summer School, Udemy 21.5-Hour Python & AI), Financial Technologies (FIN-E Summit — Borsa Istanbul & Param), and Algorithmic Programming (IMU & GDSC, TIM InovaTIM). Credential IDs, instructors, and technical competencies are detailed on each card; click any card to inspect the full-resolution document.",
     certs_zoom_hint: "Click to zoom",
     cert_modal_default_title: "Certificate Preview",
     cert_verify_btn: "Verify Credential ↗",
@@ -790,7 +790,7 @@ class I18nManager {
   }
 }
 
-// Doğrulanmış Sertifikalar & Eğitim Belgeleri Yapılandırılmış Kataloğu (10 Belge)
+// Doğrulanmış Sertifikalar & Eğitim Belgeleri Yapılandırılmış Kataloğu (17 Belge)
 window.CERTIFICATES_CATALOG = [
   {
     id: "fine-summit",
