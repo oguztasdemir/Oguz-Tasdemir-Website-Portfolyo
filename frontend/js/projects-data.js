@@ -203,7 +203,7 @@ const PROJECTS_DATA = [
   {
     "id": "portfolio-console",
     "title": "Kişisel Portfolyo Web Sitesi",
-    "category": "fullstack",
+    "category": "Web & Platform",
     "tier": 1,
     "visibility": "public",
     "summary": "25+ mühendislik projesini, matematik tezini ve düşük seviyeli sistem çözümlerini harici UI kütüphanesi kullanmadan %100 Vanilla CSS ve canlı çift dil motoruyla sunan interaktif çalışma konsolu.",

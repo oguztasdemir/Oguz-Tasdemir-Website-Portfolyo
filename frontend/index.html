@@ -83,11 +83,11 @@
         <!-- Dil Seçici (Language Switcher: TR / EN) -->
         <div class="rail-lang-switcher" id="railLangSwitcher">
           <button class="lang-option-btn active" data-lang="tr" id="langBtnTr" title="Türkçe">
-            <span class="lang-flag">🇹🇷</span>
+            <span class="lang-flag"></span>
             <span class="lang-code">TR</span>
           </button>
           <button class="lang-option-btn" data-lang="en" id="langBtnEn" title="English">
-            <span class="lang-flag">🇬🇧</span>
+            <span class="lang-flag"></span>
             <span class="lang-code">EN</span>
           </button>
         </div>
@@ -152,6 +152,10 @@
                   <button class="home-secondary-launch-btn" id="homeGoCertsHeroBtn">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
                     <span data-i18n="hero_btn_certs">Sertifikalarım (17 Belge)</span>
+                  </button>
+                  <button type="button" class="hero-btn-secondary" onclick="document.querySelector('[data-view=contact]')?.click()">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    <span data-i18n="hero_btn_contact">İletişime Geç</span>
                   </button>
                 </div>
               </div>
@@ -848,12 +852,12 @@
               </button>
               <button class="tier-tab-btn" data-tier="private">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-                <span data-i18n="tier_private">🔒 Özel Ar-Ge / Geliştirme (Private)</span>
+                <span data-i18n="tier_private">Özel Ar-Ge / Geliştirme (Private)</span>
                 <span class="tier-count-pill" id="tierCountPrivate">8</span>
               </button>
               <button class="tier-tab-btn live-tier-btn" data-tier="live">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L24 21H0L12 0Z"/></svg>
-                <span data-i18n="tier_live">▲ Canlı Web Demoları</span>
+                <span data-i18n="tier_live">Canlı Web Demoları</span>
                 <span class="tier-count-pill" id="tierCountLive">2</span>
               </button>
             </div>
@@ -1073,7 +1077,7 @@
               <div class="panel-header-title-row">
                 <h3 class="panel-header-title" data-i18n="certs_page_title">Eğitimler &amp; Yetkinlik Sertifikaları</h3>
               </div>
-              <span class="panel-status-counter" data-i18n="certs_page_counter">10 Doğrulanmış Kayıt</span>
+              <span class="panel-status-counter" data-i18n="certs_page_counter">17 Doğrulanmış Kayıt</span>
             </div>
 
             <p class="about-paragraph" data-i18n="certs_page_desc" style="margin-bottom: 18px;">
@@ -1083,7 +1087,7 @@
             <div class="certs-pillars-strip" aria-label="Sertifika Yetkinlik Alanları">
               <div class="cert-pillar-chip">
                 <span class="cert-pillar-dot" style="background:#58a6ff;"></span>
-                <span data-i18n="certs_pillar_1">Üretken AI, LLM &amp; Ajanlar (4 Belge: BTK, TRAI, AWS, Google)</span>
+                <span data-i18n="certs_pillar_1">Üretken AI, LLM &amp; Ajanlar (5 Belge: BTK, TRAI, AWS, Google, Turkcell)</span>
               </div>
               <div class="cert-pillar-chip">
                 <span class="cert-pillar-dot" style="background:#3fb950;"></span>
@@ -1095,7 +1099,7 @@
               </div>
               <div class="cert-pillar-chip">
                 <span class="cert-pillar-dot" style="background:#a371f7;"></span>
-                <span data-i18n="certs_pillar_4">Algoritma, Python &amp; Robotik (2 Belge: İMÜ &amp; GDSC, TİM İnovaTİM)</span>
+                <span data-i18n="certs_pillar_4">Algoritma, Python &amp; Robotik (8 Belge: Turkcell 101–401, İMÜ &amp; GDSC, TİM)</span>
               </div>
             </div>
 
@@ -1664,11 +1668,11 @@
         <span class="mobile-sheet-label">DİL SEÇENEĞİ / LANGUAGE</span>
         <div class="mobile-sheet-lang-row">
           <button class="lang-option-btn active" data-lang="tr" id="mobileSheetLangTr">
-            <span class="lang-flag">🇹🇷</span>
+            <span class="lang-flag"></span>
             <span>Türkçe (TR)</span>
           </button>
           <button class="lang-option-btn" data-lang="en" id="mobileSheetLangEn">
-            <span class="lang-flag">🇬🇧</span>
+            <span class="lang-flag"></span>
             <span>English (EN)</span>
           </button>
         </div>

@@ -29,6 +29,8 @@ const I18N_DICTIONARY = {
     hero_btn_projects: "Projeleri Keşfet",
     hero_btn_about: "Gelişim Hikayesi & Biyografi",
     hero_btn_certs: "Sertifikalarım (17 Belge)",
+    hero_btn_contact: "Contact Me",
+    hero_btn_contact: "İletişime Geç",
 
     // Telemetri Şeridi
     telemetry_projects_lbl: "Geliştirilen Proje",
@@ -73,8 +75,8 @@ const I18N_DICTIONARY = {
     search_placeholder: "Proje adı, sistem veya teknoloji ara... (Ctrl+K)",
     tier_all: "Tüm Sistemler",
     tier_public: "🌐 Açık Kaynak (Public)",
-    tier_private: "🔒 Özel Ar-Ge / Geliştirme (Private)",
-    tier_live: "▲ Canlı Web Demoları",
+    tier_private: "Özel Ar-Ge / Geliştirme (Private)",
+    tier_live: "Canlı Web Demoları",
     cat_all: "Tüm Kategoriler",
     cat_academic: "🎓 Akademik & Tez",
     cat_ai: "Yapay Zeka & RAG",
@@ -184,7 +186,7 @@ const I18N_DICTIONARY = {
 
     // Sertifikalar Görünümü
     certs_page_title: "Eğitimler & Yetkinlik Sertifikaları",
-    certs_page_counter: "10 Doğrulanmış Kayıt",
+    certs_page_counter: "17 Doğrulanmış Kayıt",
     certs_page_desc: "Üretken yapay zeka ve LLM mimarileri (BTK Akademi, TRAI, AWS, Google), uygulamalı veri bilimi ve makine öğrenmesi (Coderspace 48 Saat Yaz Okulu, Udemy 21.5 Saat Python & AI), finansal teknolojiler (FIN-E Summit — Borsa İstanbul & Param) ve algoritmik programlama (İMÜ & GDSC, TİM İnovaTİM) alanlarında tamamladığım 17 doğrulanmış sertifika ve başarı belgesi. Sertifika numaraları, eğitmen bilgileri ve kazanılan teknik yetkinlikler kartlarda detaylandırılmıştır; belgeleri tam ekran incelemek için kartların üzerine tıklayabilirsiniz.",
     certs_zoom_hint: "Büyütmek için tıkla",
     cert_modal_default_title: "Sertifika Önizleme",
@@ -198,10 +200,10 @@ const I18N_DICTIONARY = {
     cert_meta_tags_lbl: "İlişkili Teknik Yetkinlikler",
     cert_modal_verify_cta: "Resmi Doğrulama Sayfası ↗",
     cert_modal_raw_cta: "Görseli Tam Boyut Aç ↗",
-    certs_pillar_1: "Üretken AI, LLM & Ajanlar (4 Belge: BTK, TRAI, AWS, Google)",
+    certs_pillar_1: "Üretken AI, LLM & Ajanlar (5 Belge: BTK, TRAI, AWS, Google, Turkcell)",
     certs_pillar_2: "Veri Bilimi & Makine Öğrenmesi (3 Belge: Coderspace 48s, Udemy 21.5s, BTK)",
     certs_pillar_3: "FinTech & Borsa Ekosistemi (1 Belge: FIN-E Summit)",
-    certs_pillar_4: "Algoritma, Python & Robotik (2 Belge: İMÜ & GDSC, TİM İnovaTİM)",
+    certs_pillar_4: "Algoritma, Python & Robotik (8 Belge: Turkcell 101–401, İMÜ & GDSC, TİM)",
 
     // Sertifika 1: FIN-E SUMMIT
     cert_1_issuer_short: "ÖĞRENCİ KARİYERİ • BORSA İSTANBUL • PARAM",
@@ -381,6 +383,7 @@ const I18N_DICTIONARY = {
     hero_btn_projects: "Explore Projects",
     hero_btn_about: "Growth Story & Biography",
     hero_btn_certs: "My Certificates (17 Credentials)",
+    hero_btn_contact: "Contact Me",
 
     // Telemetry Ribbon
     telemetry_projects_lbl: "Engineered Projects",
@@ -426,7 +429,7 @@ const I18N_DICTIONARY = {
     tier_all: "All Systems",
     tier_public: "🌐 Open Source (Public)",
     tier_private: "🔒 Proprietary / R&D (Private)",
-    tier_live: "▲ Live Web Demos",
+    tier_live: "Live Web Demos",
     cat_all: "All Categories",
     cat_academic: "🎓 Academic & Thesis",
     cat_ai: "Artificial Intelligence & RAG",
@@ -536,7 +539,7 @@ const I18N_DICTIONARY = {
 
     // Certificates View
     certs_page_title: "Education & Accredited Certificates",
-    certs_page_counter: "10 Verified Credentials",
+    certs_page_counter: "17 Verified Credentials",
     certs_page_desc: "17 verified certificates and achievement credentials spanning Generative AI & LLM Architectures (BTK Academy, TRAI, AWS, Google), Applied Data Science & Machine Learning (Coderspace 48-Hour Summer School, Udemy 21.5-Hour Python & AI), Financial Technologies (FIN-E Summit — Borsa Istanbul & Param), and Algorithmic Programming (IMU & GDSC, TIM InovaTIM). Credential IDs, instructors, and technical competencies are detailed on each card; click any card to inspect the full-resolution document.",
     certs_zoom_hint: "Click to zoom",
     cert_modal_default_title: "Certificate Preview",
@@ -553,7 +556,7 @@ const I18N_DICTIONARY = {
     certs_pillar_1: "Generative AI, LLMs & Agents (4 Credentials: BTK, TRAI, AWS, Google)",
     certs_pillar_2: "Data Science & Machine Learning (3 Credentials: Coderspace 48h, Udemy 21.5h, BTK)",
     certs_pillar_3: "FinTech & Capital Markets (1 Credential: FIN-E Summit)",
-    certs_pillar_4: "Algorithms, Python & Robotics (2 Credentials: IMU & GDSC, TIM InovaTIM)",
+    certs_pillar_4: "Algorithms, Python & Robotics (8 Credentials: Turkcell 101–401, IMU & GDSC, TIM)",
 
     // Certificate 1: FIN-E SUMMIT
     cert_1_issuer_short: "OGRENCI KARIYERI • BORSA ISTANBUL • PARAM",
