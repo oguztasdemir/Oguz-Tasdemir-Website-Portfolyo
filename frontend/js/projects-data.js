@@ -424,6 +424,61 @@ const PROJECTS_DATA = [
     ]
   },
   {
+    "id": "ai-game-studio",
+    "title": "AI Game Studio — Otonom Çoklu-Ajan Oyun Geliştirme Platformu",
+    "category": "ai",
+    "categoryLabel": "Üretken Yapay Zeka & Oyun Motoru",
+    "badge": "Özel Ar-Ge / Geliştirme",
+    "summary": "Tek bir doğal dil oyun fikrinden başlayarak yerel Ollama modelleri (DeepSeek-R1, Qwen2.5-Coder, Hermes3, Llama3.2-Vision) ile GDD tasarımı, GDScript/C# kod üretimi, Godot 4.6.2 sahne (.tscn) inşası ve otonom playtest süreçlerini uçtan uca yürüten yerel oyun stüdyosu IDE'si.",
+    "highlightMetric": "Godot 4.6.2 + 4 Yerel LLM • Task DAG & Otonom Playtester",
+    "techStack": [
+      "Python & FastAPI",
+      "React + Vite + Tailwind",
+      "Monaco Editor",
+      "Ollama (DeepSeek-R1 / Qwen2.5-Coder)",
+      "Godot 4.6.2 / Unity / Unreal",
+      "Task DAG Orkestratör",
+      "SQLite Experience Memory"
+    ],
+    "githubUrl": null,
+    "demoUrl": null,
+    "caseStudy": {
+      "problem": "Bağımsız oyun geliştirme süreçleri; oyun tasarımı (GDD), mekanik kodlama, sahne kurulumu, varlık üretimi ve hata ayıklama gibi çok farklı uzmanlık alanlarını tek geliştiricinin omuzlarına yükler. Bulut LLM'ler ise büyük oyun motoru projelerinin dosya/sahne yapısını takip edemez ve yüksek API maliyeti oluşturur.",
+      "architecture": "Tüketici sınıfı yerel GPU donanımında (RTX 4060 8GB VRAM) çalışmak üzere tasarlanan modüler monolit mimari:\n1) Merkezi Orkestratör & Task DAG: Doğal dil oyun fikrini bağımlılık grafiğine (DAG) bölerek Planlama, Üretim, Kalite ve Yayın ajan departmanlarına dağıtır.\n2) Model Router & GPU Kaynak Yöneticisi: Göreve göre yerel Ollama modellerini (DeepSeek-R1 8B analiz, Hermes3 8B GDD tasarımı, Qwen2.5-Coder 7B kodlama, Llama3.2-Vision görsel denetim) dinamik olarak yönlendirir.\n3) Oyun Motoru Adaptörleri & Dijital İkiz: Godot 4.6.2 (.tscn sahne/script), Unity ve Unreal Engine köprüleriyle doğrudan geçerli sahneler üretir; SQLite tabanlı Experience Memory ile hataları öğrenir.\n4) Stüdyo Web IDE: React + Monaco Editor + canlı VRAM/RAM telemetrisi, entegre terminal ve tek tıkla Run Game / Build akışı sunar.",
+      "keyChallenge": "8 GB VRAM sınırında birden fazla uzman yerel LLM'i sırayla yönetip oyun motorunda doğrudan derlenip çalışabilen hatasız Godot 4 (.tscn / .gd) sahneleri ve otonom playtest geri bildirim döngüsü kurmak.",
+      "features": [
+        "Tek doğal dil prompt'undan uçtan uca GDD, görev DAG'ı, kod ve Godot 4.6.2 sahne (.tscn) üretimi",
+        "Göreve özel 4 yerel Ollama modeli yönlendirmesi (DeepSeek-R1, Qwen2.5-Coder, Hermes3, Llama3.2-Vision)",
+        "Canlı VRAM/RAM telemetrisi, Monaco kod editörü, entegre terminal ve AI Asistan yan paneli",
+        "Otonom Playtester ajanı ve SQLite tabanlı Experience Memory ile kendi kendini iyileştirme döngüsü",
+        "%100 yerel/offline çalışma — harici bulut API bağımlılığı olmadan RTX 4060 üzerinde tam orkestrasyon"
+      ]
+    },
+    "visibility": "private",
+    "tags": [
+      "ai-agents",
+      "game-dev",
+      "godot",
+      "ollama",
+      "fastapi",
+      "react",
+      "monaco-editor",
+      "python"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/projects/ai-game-studio/01_ana_studyo_ve_proje_paneli.png",
+        "caption": "AI Game Studio Ana IDE — Godot 4.6.2, Canlı VRAM/RAM Telemetrisi, Terminal & Yerel AI Asistan",
+        "captionEn": "AI Game Studio Main IDE — Godot 4.6.2, Live VRAM/RAM Telemetry, Terminal & Local AI Assistant"
+      },
+      {
+        "src": "assets/projects/ai-game-studio/02_gorunum_2.png",
+        "caption": "Doğal Dil Oyun Fikri (AI Prompt) & Oyun Motoru Seçim Sihirbazı",
+        "captionEn": "Natural Language Game Idea (AI Prompt) & Game Engine Selection Wizard"
+      }
+    ]
+  },
+  {
     "id": "webtoon-lora-suite",
     "title": "Webtoon Hikaye Analizi & Üretken Görsel/Panel Hattı",
     "category": "ai",

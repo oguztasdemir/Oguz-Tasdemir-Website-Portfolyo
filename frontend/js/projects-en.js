@@ -54,7 +54,26 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-    "cortex-rag": {
+      "ai-game-studio": {
+    "title": "AI Game Studio — Autonomous Multi-Agent Game Development Platform",
+    "categoryLabel": "Generative AI & Game Engine",
+    "badge": "Private R&D / In-Progress",
+    "summary": "Local autonomous desktop game studio IDE pairing Ollama models (DeepSeek-R1, Qwen2.5-Coder, Hermes3, Llama3.2-Vision) with Godot 4.6.2 scene generation, Task DAG orchestration, and autonomous playtesting loops.",
+    "highlightMetric": "Godot 4.6.2 + 4 Local LLMs • Task DAG & Autonomous Playtester",
+    "caseStudy": {
+      "problem": "Indie game development requires juggling game design, gameplay coding, scene assembly, asset generation, and QA testing, while cloud LLMs lack persistent engine awareness and incur high API costs.",
+      "architecture": "Modular monolith built for consumer GPUs (RTX 4060 8GB VRAM): Central Task DAG Orchestrator, GPU-aware Ollama Model Router, Godot 4.6.2 / Unity / Unreal Engine adapters, SQLite Experience Memory, and a React + Monaco Studio IDE with live VRAM/RAM telemetry.",
+      "keyChallenge": "Orchestrating four specialized local LLMs within an 8GB VRAM budget to generate valid, runnable Godot 4 (.tscn / .gd) scenes with an autonomous playtest-and-fix feedback loop.",
+      "features": [
+        "End-to-end generation from a single natural language prompt to GDD, Task DAG, code, and Godot 4.6.2 scenes",
+        "Dynamic routing across 4 local Ollama models (DeepSeek-R1, Qwen2.5-Coder, Hermes3, Llama3.2-Vision)",
+        "React + Monaco Studio IDE with live VRAM/RAM telemetry, integrated terminal, and AI Assistant",
+        "Autonomous Playtester agent with SQLite Experience Memory self-improvement loop",
+        "100% local/offline execution without external cloud API dependencies"
+      ]
+    }
+  },
+  "cortex-rag": {
     "title": "Cortex RAG — 100% Offline Enterprise Document & AI Platform",
     "categoryLabel": "Generative AI & Offline RAG",
     "badge": "Private R&D / In-Progress",
