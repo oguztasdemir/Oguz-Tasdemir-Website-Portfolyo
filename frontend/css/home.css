@@ -1040,3 +1040,77 @@
   }
 }
 
+
+
+/* === LINEAR / VERCEL MONOCHROME POLISH === */
+:root:not([data-theme="light"]) {
+  --bg-main: #0a0a0b;
+  --bg-surface: #111113;
+  --bg-panel: #111113;
+  --bg-card: #111113;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-color: rgba(255, 255, 255, 0.08);
+}
+
+:root:not([data-theme="light"]) body,
+:root:not([data-theme="light"]) .workspace-shell,
+:root:not([data-theme="light"]) .workspace-view {
+  background: #0a0a0b !important;
+  background-image: none !important;
+}
+
+/* Remove AI-cliche purple/blue gradient text -> crisp high-contrast neutral */
+:root:not([data-theme="light"]) .home-glamour-title-sub {
+  background: none !important;
+  -webkit-background-clip: unset !important;
+  -webkit-text-fill-color: #a1a1aa !important;
+  color: #a1a1aa !important;
+  font-weight: 500;
+}
+
+/* Remove neon glow on primary CTA -> crisp Vercel white/dark button */
+:root:not([data-theme="light"]) .home-primary-launch-btn {
+  background: #f4f4f5 !important;
+  color: #09090b !important;
+  border: 1px solid #f4f4f5 !important;
+  box-shadow: none !important;
+}
+:root:not([data-theme="light"]) .home-primary-launch-btn:hover {
+  background: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(255, 255, 255, 0.12) !important;
+  transform: translateY(-1px);
+}
+
+/* Calm secondary buttons & pulse badge (stop blinking green dot) */
+:root:not([data-theme="light"]) .home-secondary-launch-btn,
+:root:not([data-theme="light"]) .hero-btn-secondary {
+  background: #141417 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  color: #e4e4e7 !important;
+  box-shadow: none !important;
+}
+:root:not([data-theme="light"]) .home-secondary-launch-btn:hover,
+:root:not([data-theme="light"]) .hero-btn-secondary:hover {
+  background: #1c1c21 !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+.pulse-dot-ring {
+  animation: none !important;
+  box-shadow: none !important;
+}
+
+:root:not([data-theme="light"]) .home-live-pulse-badge {
+  background: rgba(255, 255, 255, 0.04) !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  color: #a1a1aa !important;
+}
+
+/* Crisp flat cards */
+:root:not([data-theme="light"]) .home-flagship-console,
+:root:not([data-theme="light"]) .home-telemetry-ribbon,
+:root:not([data-theme="light"]) .showcase-card {
+  background: #111113 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: none !important;
+}

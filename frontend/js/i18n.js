@@ -24,8 +24,9 @@ const I18N_DICTIONARY = {
 
     // Ana Sayfa (Home Hero)
     hero_pulse_text: "İstanbul • Matematik Lisans Mezunu • Aktif Geliştirici",
-    hero_title_sub: "Sistem Mimarisi · Veri Bilimi · Yapay Zeka",
-    hero_desc: "Bu platform; geliştirdiğim projeleri, çözülen gerçek saha problemlerini, düşük seviyeli donanım protokollerini ve otonom yapay zeka ajanlarını teknik şeffaflıkla sunan interaktif bir çalışma konsoludur. Geliştirilen yeni projeler ve sistem mimarileri düzenli olarak buraya dahil edilir.",
+    hero_title_sub: "Python & Yapay Zeka (ML / LLM) Geliştiricisi",
+    flagship_title: "ÖNE ÇIKAN PROJELER",
+    hero_desc: "İstanbul Medeniyet Üniversitesi Matematik mezunuyum. Makine öğrenmesi modelleri, yerel LLM/RAG sistemleri ve üretimde 7/24 çalışan masaüstü/web yazılımları geliştiriyorum — 17 açık kaynak repomun tamamı otomatik pytest ve GitHub Actions CI ile doğrulanmıştır.",
     hero_btn_projects: "Projeleri Keşfet",
     hero_btn_about: "Gelişim Hikayesi & Biyografi",
     hero_btn_certs: "Sertifikalarım (17 Belge)",
@@ -163,9 +164,9 @@ const I18N_DICTIONARY = {
     // Hakkımda Görünümü
     about_tag_badge: "Biyografi & Yazılım Yolculuğu",
     about_person_subtitle: "İstanbul Medeniyet Üniversitesi Matematik Bölümü mezunuyum (2026). Küçük yaşlarda oyun minigameleri kodlayarak başladığım yazılım yolculuğuma; donanım devreleri, veri otomasyonu, optimize masaüstü sistemleri ve ağırlıklı olarak <strong>Yapay Zeka & Makine Öğrenmesi</strong> çözümleri geliştirerek devam ediyorum.",
-    about_story_heading: "Nasıl Başladım?",
-    about_story_p1: "Yazılıma ilk olarak <strong>2013 yılında Lua</strong> diliyle oyun minigameleri kodlayarak başladım. Yazdığım kodun oyunda doğrudan çalıştığını görmek çok hoşuma gitmişti; algoritma mantığını ve kod yapısını bu sayede küçük yaşta öğrendim.",
-    about_story_p2: "<strong>2018'de lise 3. sınıftayken</strong> okulumuza Türk-Alman Üniversitesi Mekatronik Bölümü'nden iki abla gelip bize robotik kodlama eğitimi verdi. <strong>Arduino ve devrelerle</strong> ilk defa o zaman tanıştım. Sensörler, motorlar ve devre kartlarıyla çalışarak yazılımın fiziksel parçalarla nasıl haberleştiğini gördüm.",
+    about_story_heading: "Mühendislik Yaklaşımım",
+    about_story_p1: "İstanbul Medeniyet Üniversitesi <strong>Matematik</strong> mezunuyum. Analitik ve algoritmik temeli; <strong>Python</strong>, makine öğrenmesi (CatBoost, LightGBM, Scikit-Learn) ve yerel <strong>LLM / RAG</strong> sistemleriyle birleştirerek gerçek saha problemlerini çözen yazılımlar geliştiriyorum.",
+    about_story_p2: "Sadece prototip değil, üretimde ayakta kalan sistemler kurmaya odaklanıyorum: kendi marketimizde 7/24 çalışan SQLite WAL ve termal yazıcı (ESC/POS) entegreli POS yazılımından, BIST 612 şirketlik bilanço tahmin motoruna kadar tüm açık kaynak projelerimi otomatik <strong>pytest</strong> testleri ve <strong>GitHub Actions CI</strong> ile sürdürüyorum.",
     about_story_p3: "Daha sonra <strong>İstanbul Medeniyet Üniversitesi Matematik Bölümü</strong>'ne girdim. Burada aldığım matematik eğitimi, yazılım tarafında özellikle veri yapılarını ve algoritmaları daha mantıklı ve sağlam kurmamı sağladı.",
     about_story_p4: "<strong>2021 sonrasında</strong> ise doğrudan işe yarayan somut projelere odaklandım. Python ile web scraping ve veri otomasyonları geliştirmenin yanı sıra; veri tabanı mimarisi, donanım entegrasyonları, termal yazıcı protokolleri (ESC/POS, ZPL) ve yüksek performanslı masaüstü sistemleri geliştirmeye ağırlık verdim.",
     about_story_p5: "Zamanla sistem ve yazılım tecrübemi matematik altyapımla birleştirerek <strong>Yapay Zeka ve Makine Öğrenmesi</strong> alanına yöneldim. Özellikle internete kapalı (offline) yerel ortamlarda çalışan açık kaynak dil modelleri (LLM), semantik arama ve RAG mimarileri, veri sınıflandırma ve makine öğrenmesi modelleri üzerine çalışarak kendimi bu alanda geliştirdim. Şu anda da ağırlıklı olarak yapay zeka destekli akıllı araçlar ve optimize edilmiş masaüstü sistemleri üretiyorum.",
@@ -379,7 +380,7 @@ const I18N_DICTIONARY = {
     // Home Hero
     hero_pulse_text: "Istanbul • B.Sc. Mathematics Graduate • Active Developer",
     hero_title_sub: "System Architecture · Data Science · Artificial Intelligence",
-    hero_desc: "This platform is an interactive engineering workstation showcasing my software projects, real-world solutions, low-level hardware protocols, and autonomous AI agents with technical transparency. New systems and architectures are continuously integrated here.",
+    hero_desc: "Mathematics graduate from Istanbul Medeniyet University. I build machine learning models, local LLM/RAG systems, and 24/7 production desktop & web applications — all 17 open-source repositories are verified with automated pytest suites and GitHub Actions CI.",
     hero_btn_projects: "Explore Projects",
     hero_btn_about: "Growth Story & Biography",
     hero_btn_certs: "My Certificates (17 Credentials)",
