@@ -264,7 +264,7 @@ const PROJECTS_DATA = [
   {
     "id": "portfolio-console",
     "title": "Kişisel Portfolyo Web Sitesi",
-    "category": "Web & Platform",
+    "category": "web",
     "tier": 1,
     "visibility": "public",
     "summary": "25+ mühendislik projesini, matematik tezini ve düşük seviyeli sistem çözümlerini harici UI kütüphanesi kullanmadan %100 Vanilla CSS ve canlı çift dil motoruyla sunan interaktif çalışma konsolu.",
@@ -352,7 +352,8 @@ const PROJECTS_DATA = [
       }
     ],
     "badge": "Açık Kaynak Web",
-    "highlightMetric": "⚡ 26 Mühendislik Projesi & İnteraktif Mimari Vitrini"
+    "highlightMetric": "⚡ 26 Mühendislik Projesi & İnteraktif Mimari Vitrini",
+    "categoryLabel": "Web & Platform"
   },
   {
     "id": "Kredi-Notu-Siniflandirmasi-Tahmin-Modeli",

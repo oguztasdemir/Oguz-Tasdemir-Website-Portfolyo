@@ -29,7 +29,7 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-  "oymapos-barkod-sistemi": {
+  "OYMAPOS-Barkod-Sistemi": {
     title: "OymaPOS — Retail Barcode POS & Inventory Management System",
     categoryLabel: "FinTech & POS",
     badge: "In Active Production",
@@ -161,7 +161,7 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-  "airdrop-local": {
+  "Airdrop-Local": {
     title: "Local Drop — High-Speed Cross-Platform P2P File Transfer",
     categoryLabel: "Desktop & System",
     badge: "High-Speed Gigabit",
@@ -186,7 +186,7 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-  "nc-codes": {
+  "NC-Codes": {
     title: "Transformice Lua Mini-Game & Custom Physics Script Suite",
     categoryLabel: "Open Source & Gaming",
     badge: "Community Classic (2013)",
@@ -236,7 +236,7 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-  "disk-kurtarma-araci": {
+  "Disk-Kurtarma-Araci": {
     title: "Hard Drive & USB Raw Sector Forensic File Recovery Tool",
     categoryLabel: "Desktop & Forensics",
     badge: "Low-Level System",
@@ -261,7 +261,7 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-  "kpss-sinav-hazirlik": {
+  "KPSS-Sinav-Hazirlik": {
     title: "KPSS Exam Prep Platform — Digital Question Bank & Analytics",
     categoryLabel: "Academic & Exam",
     badge: "Live Web App",
@@ -286,7 +286,7 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-  "akademik-ingilizce": {
+  "Akademik-Ingilizce": {
     title: "Academic English (YDS / YÖKDİL) Spaced Repetition Vocabulary Camp",
     categoryLabel: "Academic & Language",
     badge: "Spaced Repetition (SRS)",
@@ -311,7 +311,7 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-  "gardrops-otomasyon-botu": {
+  "Gardrops-Otomasyon-Botu": {
     title: "Gardrops Social Commerce Automation & State Management Bot",
     categoryLabel: "Automation & Web",
     badge: "Bug-Proof Bot",
@@ -336,7 +336,7 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-  "oymapos-etiket-yazdirici": {
+  "Oymapos-Etiket-Yazdirici": {
     title: "OymaPOS Wi-Fi Shelf Label & Thermal Barcode Server",
     categoryLabel: "FinTech & Hardware",
     badge: "Wi-Fi Print Server",
@@ -361,7 +361,7 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-  "kredi-notu-siniflandirmasi-tahmin-modeli": {
+  "Kredi-Notu-Siniflandirmasi-Tahmin-Modeli": {
     title: "Credit Score Classification & Risk Assessment ML Pipeline",
     categoryLabel: "FinTech & ML",
     badge: "Machine Learning",
@@ -386,7 +386,7 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-  "ea-fifa-fikstur": {
+  "EA-FIFA-Fikstur": {
     title: "EA FC / FIFA Automated Tournament Fixture & Goal-Difference Engine",
     categoryLabel: "Desktop & Gaming",
     badge: "Tournament Engine",
@@ -436,7 +436,7 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-  "telegram-media-hub": {
+  "Telegram-Media-Hub": {
     title: "Telegram Educational Archive & High-Performance Batch Downloader",
     categoryLabel: "Automation & Media",
     badge: "Batch Downloader",
@@ -461,7 +461,7 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-  "soru-uygulamasi": {
+  "Soru-Uygulamasi": {
     title: "Local Network Mobile Quiz & Final Exam Study System",
     categoryLabel: "Academic & Exam",
     badge: "QR-Linked Quiz",
@@ -486,7 +486,7 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-  "hugging-face-downloader": {
+  "Hugging-face-Downloader": {
     title: "HuggingFace AI Model Resumable Downloader & Hardware Verifier",
     categoryLabel: "AI & Tools",
     badge: "Hardware Aware",
