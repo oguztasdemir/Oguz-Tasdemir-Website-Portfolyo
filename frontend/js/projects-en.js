@@ -56,13 +56,22 @@ window.PROJECTS_EN_DATA = {
 
     "cortex-rag": {
     "title": "Cortex RAG — 100% Offline Enterprise Document & AI Platform",
-    "category": "AI & RAG",
+    "categoryLabel": "Generative AI & Offline RAG",
     "badge": "Private R&D / In-Progress",
-    "status": "Private R&D / In-Progress",
-    "metric": "100% Air-Gapped • KVKK/PII Masking & Fail-Closed RBAC",
-    "shortDesc": "100% offline enterprise Hybrid RAG & deterministic Python verification platform analyzing PDF, Office, image, and audio files locally via Ollama without sending a single byte outside.",
-    "problem": "Uploading confidential contracts, financial tables, and PII documents to cloud LLM APIs creates severe data leakage risks, while standard RAG pipelines hallucinate on large spreadsheets and contract diffs.",
-    "architecture": "Fully air-gapped FastAPI + React 19 + Ollama stack (docker-compose.offline.yml) featuring Fail-Closed RBAC, automated PII masking, offline RapidOCR/Tesseract ingestion, and zero-hallucination deterministic Python engines."
+    "summary": "100% air-gapped Hybrid RAG + Agent platform analyzing corporate documents (PDF, Word, Excel, PowerPoint, scanned images, and audio) completely offline via local Ollama LLMs and zero-hallucination deterministic Python verification engines.",
+    "highlightMetric": "100% Air-Gapped • PII/KVKK Masking & Fail-Closed RBAC",
+    "caseStudy": {
+      "problem": "Uploading confidential contracts, financial tables, and regulated PII documents to cloud LLM APIs introduces severe data leakage risks, while standard vector RAG pipelines hallucinate on large spreadsheet aggregations, exhaustive entity scans, and contract diffs.",
+      "architecture": "Fully air-gapped FastAPI + React 19 + Ollama architecture (docker-compose.offline.yml) with 4 core layers: offline multi-format & RapidOCR/Tesseract ingestion, deterministic Python engines (entity_scanner, document_classifier, diff_service, tabular_query_engine), Fail-Closed RBAC + automated PII masking + Indirect Prompt Injection protection, and one-click Word/Excel/PowerPoint/masked-PDF report generation.",
+      "keyChallenge": "Achieving zero-hallucination accuracy on complex tabular queries and contract diffs using local Ollama models inside an air-gapped environment by pairing LLM reasoning with deterministic Python verification engines and clickable citations.",
+      "features": [
+        "100% Air-Gapped offline execution via Ollama & Docker Offline — zero bytes leave the network",
+        "Zero-hallucination deterministic Python engines (Entity Scanner, Contract Diff, Excel/CSV Analytics, 0.05s Inventory)",
+        "Fail-Closed RBAC, automated PII/KVKK masking (National ID, IBAN, phone, email), and audit logging",
+        "Multi-format ingestion for PDF, DOCX, XLSX, CSV, PPTX, scanned images (RapidOCR/Tesseract), and audio",
+        "One-click export to Word (.docx), Excel (.xlsx), PowerPoint (.pptx), and PII-masked PDF"
+      ]
+    }
   },
   "cortex": {
     title: "Cortex — Local AI Coding Assistant & AST Code Analyzer IDE",

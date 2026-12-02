@@ -141,24 +141,46 @@ const PROJECTS_DATA = [
   {
     "id": "cortex-rag",
     "title": "Cortex RAG — %100 Çevrimdışı Kurumsal Belge & AI Platformu",
-    "category": "Yapay Zeka & RAG",
+    "category": "ai",
+    "categoryLabel": "Üretken Yapay Zeka & Offline RAG",
     "badge": "Özel Ar-Ge / Geliştirme",
-    "visibility": "private",
-    "status": "Özel Ar-Ge / Geliştirme",
-    "githubUrl": null,
-    "liveUrl": null,
-    "metric": "%100 Air-Gapped • KVKK/PII Maskeleme & Fail-Closed RBAC",
-    "shortDesc": "İnternet bağlantısı olmadan tek bir bayt veriyi dışarı çıkarmadan PDF, Office, görsel ve ses belgelerini yerel Ollama LLM ve deterministik Python doğrulama motorlarıyla analiz eden kurumsal offline RAG platformu.",
-    "problem": "Kurumların gizli sözleşme, finansal tablo ve KVKK kapsamındaki belgelerini bulut tabanlı LLM servislerine (ChatGPT/Claude) yüklemesi veri sızıntısı riski taşır; klasik RAG sistemleri ise büyük Excel tablolarında ve sözleşme kıyaslamalarında halüsinasyon üretir.",
-    "architecture": "Tamamen çevrimdışı (docker-compose.offline.yml) çalışan FastAPI + React 19 + Ollama mimarisi. Fail-Closed RBAC erişim katmanı, TCKN/IBAN otomatik KVKK maskeleme, RapidOCR/Tesseract çoklu format okuyucu ve sıfır halüsinasyonlu deterministik Python motorları (entity_scanner, diff_service, tabular_query_engine) içerir.",
+    "summary": "Kurumsal belgeleri (PDF, Word, Excel, PowerPoint, taranmış görseller ve ses kayıtları) internet bağlantısı olmadan, tek bir bayt veriyi dışarı çıkarmadan yerel Ollama LLM ve deterministik Python doğrulama motorlarıyla analiz eden %100 air-gapped Hibrit RAG + Ajan platformu.",
+    "highlightMetric": "%100 Air-Gapped • KVKK/PII Maskeleme & Fail-Closed RBAC",
     "techStack": [
-      "Python",
+      "Python 3.11+",
       "FastAPI",
       "React 19 & Vite",
       "Ollama (Local LLM)",
       "Docker Offline",
-      "RBAC & KVKK",
-      "RapidOCR / PyMuPDF"
+      "Fail-Closed RBAC & KVKK",
+      "RapidOCR / PyMuPDF",
+      "Deterministik Python Motorları"
+    ],
+    "githubUrl": null,
+    "demoUrl": null,
+    "caseStudy": {
+      "problem": "Kurumların gizli sözleşme, finansal tablo, personel ve KVKK kapsamındaki belgelerini bulut tabanlı LLM servislerine (ChatGPT, Claude vb.) yüklemesi ciddi veri sızıntısı ve mevzuat ihlali riski doğurur. Öte yandan klasik vektör RAG sistemleri büyük Excel tablolarında hesaplama yaparken, tüm belgelerde kişi/varlık tararken veya iki sözleşme arasındaki madde farklarını kıyaslarken halüsinasyon üretebilmektedir.",
+      "architecture": "Tamamen çevrimdışı (docker-compose.offline.yml) çalışacak şekilde tasarlanan FastAPI + React 19 + Ollama mimarisi 4 ana katmandan oluşur:\n1) Çoklu Format & Çevrimdışı OCR Katmanı: PyMuPDF, pypdf, RapidOCR/Tesseract ve Office ayrıştırıcıları ile PDF, DOCX, XLSX, CSV, PPTX, görsel ve ses dosyaları yerel olarak indekslenir.\n2) Deterministik Python Doğrulama Motorları (Sıfır Halüsinasyon): entity_scanner.py (%100 kapsamlı varlık/kişi tarama), document_classifier.py (otomatik evrak sınıflandırma), diff_service.py (sözleşme/versiyon farkı) ve tabular_query_engine.py (10 dosyaya kadar şeffaf Excel/CSV tablo analizi) doğal dil sorularıyla otomatik tetiklenir.\n3) Güvenlik, KVKK & RBAC Katmanı: Fail-Closed RBAC ile yetkisiz belgeler LLM bağlamına hiç girmeden engellenir; TCKN, IBAN, telefon ve e-posta gibi PII verileri otomatik maskelenir ve Indirect Prompt Injection filtrelemesi uygulanır.\n4) Kurumsal Çıktı Üretimi: Analiz sonuçlarından tıklanabilir kaynak atıflarıyla (citations) tek tıkla Word (.docx), Excel (.xlsx), PowerPoint (.pptx) ve KVKK maskeli PDF raporları üretilir.",
+      "keyChallenge": "İnternete tamamen kapalı (air-gap) ortamda hem küçük yerel LLM'lerle (Ollama) yüksek doğruluk sağlamak hem de tablo hesaplamaları ve sözleşme kıyaslamalarında sıfır halüsinasyon elde etmek için LLM yanıtlarını deterministik Python doğrulama motorları ve zorunlu kaynak atfı (citation) katmanıyla birleştirmek.",
+      "features": [
+        "%100 Çevrimdışı (Air-Gap) çalışma — tek bir bayt veri dışarı çıkmaz (Ollama + Docker Offline)",
+        "Doğal dil ile tetiklenen sıfır halüsinasyonlu deterministik motorlar (Varlık Tarama, Sözleşme Diff, Excel/CSV Analizi, 0.05 sn Envanter)",
+        "Fail-Closed RBAC (rol/departman bazlı erişim), otomatik KVKK/PII maskeleme ve denetim izi (audit log)",
+        "PDF, Word, Excel, PowerPoint, taranmış görsel (RapidOCR/Tesseract) ve ses dosyası desteği",
+        "Analiz sonuçlarından tek tıkla Word, Excel, PowerPoint ve KVKK maskeli PDF üretimi"
+      ]
+    },
+    "visibility": "private",
+    "tags": [
+      "rag",
+      "offline-ai",
+      "ollama",
+      "fastapi",
+      "react",
+      "kvkk",
+      "rbac",
+      "docker",
+      "python"
     ],
     "screenshots": [
       {
