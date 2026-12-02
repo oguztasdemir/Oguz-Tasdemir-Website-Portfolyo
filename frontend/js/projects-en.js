@@ -54,7 +54,26 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
-      "ai-game-studio": {
+        "enterprise-game-studio": {
+    "title": "Enterprise Game Studio IDE — Multi-Engine & Visual i18n Studio",
+    "categoryLabel": "Generative AI & Game IDE",
+    "badge": "Private R&D / In-Progress",
+    "summary": "Domain-Driven Pure Python & Vanilla Web enterprise game studio IDE featuring Unreal Engine 5, Unity, and Godot 4 bridges, smart template wizard, visual JSON/i18n table editor, and a project-aware local AI assistant.",
+    "highlightMetric": "UE5 / Unity / Godot 4 Bridge • Pure Python + Visual i18n Editor",
+    "caseStudy": {
+      "problem": "Teams working across Unreal Engine 5, Unity, and Godot 4 struggle with inconsistent folder architectures, manual JSON/i18n localization edits, and AI assistants unaware of live project file trees.",
+      "architecture": "Domain-Driven Clean Architecture split into 4 layers: zero-framework Python ThreadingHTTPServer gateway (studio_core), multi-engine bridges & smart template wizard (engine_hub), visual table editor for JSON/i18n files, and SQLite studio.db checkpointing (storage).",
+      "keyChallenge": "Delivering multi-engine template scaffolding, a visual JSON/i18n table editor, and a project-tree-aware local AI assistant in a lightweight Pure Python + Vanilla JS stack.",
+      "features": [
+        "One-click smart template wizard for Unreal Engine 5 (C++), Unity (C#), Godot 4 (GDScript), and GDDs",
+        "Built-in Visual Table Editor for languages/*.json and Settings/*.json files",
+        "Project-Aware local AI assistant with live folder-tree context",
+        "SQLite studio.db persistence for chat history, checkpoints, and builds",
+        "Lightweight Pure Python + Vanilla Web architecture with zero heavy framework bloat"
+      ]
+    }
+  },
+  "ai-game-studio": {
     "title": "AI Game Studio — Autonomous Multi-Agent Game Development Platform",
     "categoryLabel": "Generative AI & Game Engine",
     "badge": "Private R&D / In-Progress",

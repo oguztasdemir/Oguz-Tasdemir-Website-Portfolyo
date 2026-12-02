@@ -479,6 +479,61 @@ const PROJECTS_DATA = [
     ]
   },
   {
+    "id": "enterprise-game-studio",
+    "title": "Enterprise Game Studio IDE — Çoklu Motor & Görsel i18n Stüdyosu",
+    "category": "ai",
+    "categoryLabel": "Üretken Yapay Zeka & Oyun IDE",
+    "badge": "Özel Ar-Ge / Geliştirme",
+    "summary": "Pure Python ve Vanilla Web tabanlı, Domain-Driven katmanlı mimariyle geliştirilmiş; Unreal Engine 5, Unity ve Godot 4 köprüleri, akıllı kod/GDD şablon sihirbazı, görsel i18n/JSON tablo editörü ve proje farkındalıklı yerel AI asistanı sunan kurumsal oyun geliştirme IDE'si.",
+    "highlightMetric": "UE5 / Unity / Godot 4 Köprüsü • Pure Python + Görsel i18n Editörü",
+    "techStack": [
+      "Pure Python (Zero-Framework Gateway)",
+      "Vanilla HTML5 / CSS3 / JS",
+      "Unreal Engine 5 / Unity / Godot 4",
+      "SQLite (studio.db Checkpoint)",
+      "Ollama (Local AI)",
+      "Domain-Driven Architecture",
+      "Visual JSON / i18n Table Editor"
+    ],
+    "githubUrl": null,
+    "demoUrl": null,
+    "caseStudy": {
+      "problem": "Farklı oyun motorları (Unreal Engine 5, Unity, Godot 4) arasında çalışan ekiplerde klasör mimarisi standartları, çoklu dil (i18n) JSON dosyalarının elle düzenlenmesi ve proje bağlamından kopuk AI asistanları ciddi zaman kaybına yol açar.",
+      "architecture": "Domain-Driven Clean Architecture prensibiyle 4 izole katmana ayrılmış hafif kurumsal IDE:\n1) apps/ & studio_core/: Harici ağır web çerçevesi kullanmadan Python ThreadingHTTPServer tabanlı yüksek hızlı Studio Gateway.\n2) engine_hub/: Unreal Engine C++, Unity C# ve Godot 4 GDScript projeleri için canlı motor köprüleri ve akıllı şablon sihirbazı (smart_templates.js).\n3) Görsel Tablo Editörü: languages/*.json ve Settings/*.json dosyalarını kod yazmadan tablo formunda anlık düzenleme.\n4) storage/: SQLite tabanlı studio.db ile sohbet geçmişi, anlık checkpoint ve proje yaşam döngüsü yönetimi.",
+      "keyChallenge": "Ağır harici frontend/backend çerçeveleri olmadan sıfır bağımlılığa yakın Pure Python + Vanilla JS ile çoklu oyun motoru şablonları, görsel JSON/i18n editörü ve proje klasör ağacını bilen yerel AI asistanını tek IDE'de birleştirmek.",
+      "features": [
+        "Unreal Engine 5, Unity ve Godot 4 için tek tıkla akıllı şablon sihirbazı (C++, C#, GDScript, GDD)",
+        "languages/*.json ve Settings/*.json dosyaları için otomatik Görsel Tablo Editörü",
+        "Anlık klasör ağacını (Assets/, Scripts/, Config/) bilen Proje Farkındalıklı yerel AI asistanı",
+        "SQLite tabanlı studio.db ile sohbet geçmişi, checkpoint ve derleme (builds/) yönetimi",
+        "Pure Python + Vanilla Web ile harici framework şişkinliği olmadan anında kurulum ve çalışma"
+      ]
+    },
+    "visibility": "private",
+    "tags": [
+      "game-ide",
+      "unreal-engine",
+      "unity",
+      "godot",
+      "python",
+      "ollama",
+      "i18n",
+      "clean-architecture"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/projects/enterprise-game-studio/01_enterprise_studio_ide.png",
+        "caption": "Enterprise Game Studio IDE — Çoklu Motor & Proje Farkındalıklı AI Çalışma Alanı",
+        "captionEn": "Enterprise Game Studio IDE — Multi-Engine & Project-Aware AI Workspace"
+      },
+      {
+        "src": "assets/projects/enterprise-game-studio/02_arac_ve_sablon_paneli.png",
+        "caption": "Stüdyo Araçları & Akıllı Şablon / Motor Paneli (File)",
+        "captionEn": "Studio Tools & Smart Template / Engine Panel (File)"
+      }
+    ]
+  },
+  {
     "id": "webtoon-lora-suite",
     "title": "Webtoon Hikaye Analizi & Üretken Görsel/Panel Hattı",
     "category": "ai",
