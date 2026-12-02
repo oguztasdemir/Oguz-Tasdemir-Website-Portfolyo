@@ -54,6 +54,16 @@ window.PROJECTS_EN_DATA = {
     ]
   },
 
+    "cortex-rag": {
+    "title": "Cortex RAG — 100% Offline Enterprise Document & AI Platform",
+    "category": "AI & RAG",
+    "badge": "Private R&D / In-Progress",
+    "status": "Private R&D / In-Progress",
+    "metric": "100% Air-Gapped • KVKK/PII Masking & Fail-Closed RBAC",
+    "shortDesc": "100% offline enterprise Hybrid RAG & deterministic Python verification platform analyzing PDF, Office, image, and audio files locally via Ollama without sending a single byte outside.",
+    "problem": "Uploading confidential contracts, financial tables, and PII documents to cloud LLM APIs creates severe data leakage risks, while standard RAG pipelines hallucinate on large spreadsheets and contract diffs.",
+    "architecture": "Fully air-gapped FastAPI + React 19 + Ollama stack (docker-compose.offline.yml) featuring Fail-Closed RBAC, automated PII masking, offline RapidOCR/Tesseract ingestion, and zero-hallucination deterministic Python engines."
+  },
   "cortex": {
     title: "Cortex — Local AI Coding Assistant & AST Code Analyzer IDE",
     categoryLabel: "AI & NLP",

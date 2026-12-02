@@ -139,9 +139,49 @@ const PROJECTS_DATA = [
     ]
   },
   {
+    "id": "cortex-rag",
+    "title": "Cortex RAG — %100 Çevrimdışı Kurumsal Belge & AI Platformu",
+    "category": "Yapay Zeka & RAG",
+    "badge": "Özel Ar-Ge / Geliştirme",
+    "visibility": "private",
+    "status": "Özel Ar-Ge / Geliştirme",
+    "githubUrl": null,
+    "liveUrl": null,
+    "metric": "%100 Air-Gapped • KVKK/PII Maskeleme & Fail-Closed RBAC",
+    "shortDesc": "İnternet bağlantısı olmadan tek bir bayt veriyi dışarı çıkarmadan PDF, Office, görsel ve ses belgelerini yerel Ollama LLM ve deterministik Python doğrulama motorlarıyla analiz eden kurumsal offline RAG platformu.",
+    "problem": "Kurumların gizli sözleşme, finansal tablo ve KVKK kapsamındaki belgelerini bulut tabanlı LLM servislerine (ChatGPT/Claude) yüklemesi veri sızıntısı riski taşır; klasik RAG sistemleri ise büyük Excel tablolarında ve sözleşme kıyaslamalarında halüsinasyon üretir.",
+    "architecture": "Tamamen çevrimdışı (docker-compose.offline.yml) çalışan FastAPI + React 19 + Ollama mimarisi. Fail-Closed RBAC erişim katmanı, TCKN/IBAN otomatik KVKK maskeleme, RapidOCR/Tesseract çoklu format okuyucu ve sıfır halüsinasyonlu deterministik Python motorları (entity_scanner, diff_service, tabular_query_engine) içerir.",
+    "techStack": [
+      "Python",
+      "FastAPI",
+      "React 19 & Vite",
+      "Ollama (Local LLM)",
+      "Docker Offline",
+      "RBAC & KVKK",
+      "RapidOCR / PyMuPDF"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/projects/cortex-rag/01-welcome-workspace.png",
+        "caption": "Ana Çalışma Alanı — Belge Analizi, Proje Yönetimi & Önizleme",
+        "captionEn": "Main Workspace — Document Analysis, Project Management & Preview"
+      },
+      {
+        "src": "assets/projects/cortex-rag/02-system-architecture-guide.png",
+        "caption": "Sistem Mimarisi, Deterministik Motorlar & Air-Gap Güvenlik Kılavuzu",
+        "captionEn": "System Architecture, Deterministic Engines & Air-Gap Security Guide"
+      },
+      {
+        "src": "assets/projects/cortex-rag/03-settings-security.png",
+        "caption": "Yerel Model, RAG, OCR & KVKK Güvenlik Ayarlar Paneli",
+        "captionEn": "Local Model, RAG, OCR & KVKK Security Settings Panel"
+      }
+    ]
+  },
+  {
     "id": "cortex",
     "videoUrl": "assets/projects/cortex/demo_cortex.mp4",
-    "title": "Cortex — LLM Destekli IDE & RAG",
+    "title": "Cortex IDE — LLM Destekli Kod Editörü & Ajan Ortamı",
     "category": "ai",
     "categoryLabel": "Üretken Yapay Zeka & RAG Ajanı",
     "badge": "Özel Ar-Ge / Geliştirme",
