@@ -1,4 +1,3 @@
-// Auto-generated static data bundle for GitHub Pages deployment (PRIORITY_ORDER preserved)
 const PROJECTS_DATA = [
   {
     "id": "bist-bilanco-karlilik-tahmini",
@@ -750,6 +749,11 @@ const PROJECTS_DATA = [
     "videoUrl": "assets/projects/hyperbeam-browser/demo_hyperbeam_browser.mp4",
     "screenshots": [
       {
+        "src": "assets/projects/hyperbeam-browser/05_tam_ekran_tarayici_gorunumu.png",
+        "caption": "Yan Panel Gizlenmiş Tam Ekran Sanal Tarayıcı Görünümü",
+        "captionEn": "hyperbeam browser — Interface View #5"
+      },
+      {
         "src": "assets/projects/hyperbeam-browser/01_sanal_oda_giris_ve_oturum_olusturma.png",
         "caption": "Sanal Tarayıcı Odası Giriş & Şifreli Oturum Oluşturma Ekranı",
         "captionEn": "hyperbeam browser — Interface View #1"
@@ -768,11 +772,6 @@ const PROJECTS_DATA = [
         "src": "assets/projects/hyperbeam-browser/04_katilimci_yonetimi_ve_ortak_arastirma.png",
         "caption": "Katılımcı Listesi, WebRTC Ses/Kamera Kontrolleri & Ortak Araştırma",
         "captionEn": "hyperbeam browser — Interface View #4"
-      },
-      {
-        "src": "assets/projects/hyperbeam-browser/05_tam_ekran_tarayici_gorunumu.png",
-        "caption": "Yan Panel Gizlenmiş Tam Ekran Sanal Tarayıcı Görünümü",
-        "captionEn": "hyperbeam browser — Interface View #5"
       }
     ]
   },
@@ -1151,6 +1150,11 @@ const PROJECTS_DATA = [
     "visibility": "private",
     "screenshots": [
       {
+        "src": "assets/projects/youtube-ai-assistant/03_video_gorselleri_ve_medya_galerisi.png",
+        "caption": "Video Görselleri & Bölüm Kapak Önizleme Galerisi",
+        "captionEn": "youtube ai assistant — Interface View #3"
+      },
+      {
         "src": "assets/projects/youtube-ai-assistant/01_zaman_damgali_transkript_ve_arama_paneli.png",
         "caption": "Cortex AI YouTube Studio — Ana Sohbet & Transkript Asistanı",
         "captionEn": "youtube ai assistant — Interface View #1"
@@ -1159,11 +1163,6 @@ const PROJECTS_DATA = [
         "src": "assets/projects/youtube-ai-assistant/02_kitaplik_ve_oynatma_listeleri.png",
         "caption": "Kitaplığım — Kayıtlı Oynatma Listeleri & .m3u Dışa Aktarma",
         "captionEn": "youtube ai assistant — Interface View #2"
-      },
-      {
-        "src": "assets/projects/youtube-ai-assistant/03_video_gorselleri_ve_medya_galerisi.png",
-        "caption": "Video Görselleri & Bölüm Kapak Önizleme Galerisi",
-        "captionEn": "youtube ai assistant — Interface View #3"
       },
       {
         "src": "assets/projects/youtube-ai-assistant/04_yerel_ollama_llm_ayarlari.png",
@@ -1796,6 +1795,11 @@ const PROJECTS_DATA = [
     "demoUrl": null,
     "screenshots": [
       {
+        "src": "assets/projects/EA-FIFA-Fikstur/06_gecmis_turnuvalar_ve_sampiyonlar.png",
+        "caption": "Geçmiş Turnuvalar, Şampiyonlar Arşivi ve İstatistik Müzesi",
+        "captionEn": "EA FIFA Fikstur — Interface View #5"
+      },
+      {
         "src": "assets/projects/EA-FIFA-Fikstur/02_yeni_lig_ve_turnuva_olusturma.png",
         "caption": "Yeni Lig & Turnuva Oluşturma Modülü (Format Seçimi, Oyuncu Sayısı & Kura Modeli)",
         "captionEn": "EA FIFA Fikstur — Interface View #1"
@@ -1814,11 +1818,6 @@ const PROJECTS_DATA = [
         "src": "assets/projects/EA-FIFA-Fikstur/05_turnuva_kurallari_ve_yapilandirma.png",
         "caption": "Turnuva Kuralları, Seri Başı Mantığı ve Fikstür Yapılandırması",
         "captionEn": "EA FIFA Fikstur — Interface View #4"
-      },
-      {
-        "src": "assets/projects/EA-FIFA-Fikstur/06_gecmis_turnuvalar_ve_sampiyonlar.png",
-        "caption": "Geçmiş Turnuvalar, Şampiyonlar Arşivi ve İstatistik Müzesi",
-        "captionEn": "EA FIFA Fikstur — Interface View #5"
       },
       {
         "src": "assets/projects/EA-FIFA-Fikstur/07_veri_yonetimi_ve_kadro_guncelleme.png",
