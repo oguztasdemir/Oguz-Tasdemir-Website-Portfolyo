@@ -52,6 +52,16 @@ async def add_anti_cache_headers(request: Request, call_next):
 # API Router Bağlantısı
 app.include_router(api_router)
 
-# Statik Dosyalar (Frontend)
-if FRONTEND_DIR.exists():
-    app.mount("/", StaticFiles(directory=str(FRONTEND_DIR), html=True), name="frontend")
+# Statik Dosyalar (dist/ varsa onu, yoksa frontend/ sun)
+from pathlib import Path as _Path
+_dist_dir = _Path(__file__).resolve().parent.parent / "dist"
+if not _dist_dir.exists():
+    try:
+        from scripts.build_site import build as _build_site
+        _build_site()
+    except Exception:
+        pass
+
+_static_root = _dist_dir if _dist_dir.exists() else FRONTEND_DIR
+if _static_root.exists():
+    app.mount("/", StaticFiles(directory=str(_static_root), html=True), name="frontend")

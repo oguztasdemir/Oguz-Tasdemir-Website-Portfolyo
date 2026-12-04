@@ -49,7 +49,8 @@ class ProjectService:
         ]
 
         projects_dict = {}
-        for file_path in PROJECTS_DIR.glob("*.json"):
+        json_files = list(PROJECTS_DIR.glob("*/metadata.json")) + list(PROJECTS_DIR.glob("*.json"))
+        for file_path in json_files:
             try:
                 with open(file_path, "r", encoding="utf-8") as f:
                     data = json.load(f)
@@ -103,21 +104,21 @@ class ProjectService:
 
     @staticmethod
     def get_project_by_id(project_id: str) -> Optional[dict]:
-        # 1. Doğrudan dosya adı kontrolü (case-sensitive)
-        single_file = PROJECTS_DIR / f"{project_id}.json"
-        if single_file.exists():
-            try:
-                with open(single_file, "r", encoding="utf-8") as f:
-                    return json.load(f)
-            except Exception:
-                pass
-
-        # 2. Case-insensitive dosya adı kontrolü
-        target_lower = f"{project_id.lower()}.json"
-        for f in PROJECTS_DIR.glob("*.json"):
-            if f.name.lower() == target_lower:
+        # 1. Doğrudan klasör / dosya kontrolü
+        for candidate in (PROJECTS_DIR / project_id / "metadata.json", PROJECTS_DIR / f"{project_id}.json"):
+            if candidate.exists():
                 try:
-                    with open(f, "r", encoding="utf-8") as file:
+                    with open(candidate, "r", encoding="utf-8") as f:
+                        return json.load(f)
+                except Exception:
+                    pass
+
+        # 2. Case-insensitive kontrol
+        target_lower = project_id.lower()
+        for d in PROJECTS_DIR.iterdir():
+            if d.is_dir() and d.name.lower() == target_lower and (d / "metadata.json").exists():
+                try:
+                    with open(d / "metadata.json", "r", encoding="utf-8") as file:
                         return json.load(file)
                 except Exception:
                     pass
