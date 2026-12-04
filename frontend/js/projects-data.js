@@ -1900,7 +1900,7 @@ const PROJECTS_DATA = [
   },
   {
     "id": "Gardrops-Otomasyon-Botu",
-    "videoUrl": "assets/projects/Gardrops-Otomasyon-Botu/demo_gardrops_botu.mp4",
+    "videoUrl": "",
     "title": "Gardrops Pazaryeri & Takip Otomasyonu (2022)",
     "category": "web",
     "categoryLabel": "Pazaryeri Takip & Etkileşim Botu",
@@ -1930,7 +1930,7 @@ const PROJECTS_DATA = [
     "visibility": "public",
     "screenshots": [
       {
-        "src": "assets/projects/Gardrops-Otomasyon-Botu/01_gardrops_otomasyon_konsolu_ve_diferansiyel_filtre.png",
+        "src": "",
         "caption": "Gardrops Pazaryeri Takip Konsolu (Diferansiyel Önbellek, Kitle Havuzu & Telemetri)",
         "captionEn": "Gardrops Otomasyon Botu — Interface View #1"
       }
@@ -2001,7 +2001,7 @@ const PROJECTS_DATA = [
   },
   {
     "id": "NC-Codes",
-    "videoUrl": "assets/projects/NC-Codes/demo_nc_codes.mp4",
+    "videoUrl": "",
     "title": "Transformice Lua Mini Oyun & Script Paketi (2013)",
     "category": "desktop",
     "categoryLabel": "Fizik & Lua Oyun Script Arşivi",
@@ -2032,27 +2032,27 @@ const PROJECTS_DATA = [
     "visibility": "public",
     "screenshots": [
       {
-        "src": "assets/projects/NC-Codes/01_night_ball_3d_futbol_fizik_motoru.png",
+        "src": "",
         "caption": "Night Ball 3D Futbol & Fizik Motoru — TFM API üzerinde çalışan özel top fiziği, şut dinamikleri ve otomatik skor tabelası.",
         "captionEn": "NC Codes — Interface View #1"
       },
       {
-        "src": "assets/projects/NC-Codes/02_battleground_savas_ve_can_bari.png",
+        "src": "",
         "caption": "Battleground Hayatta Kalma & Can Barı — Oyuncular arası hasar sistemi, parçacık efektleri ve canlı eleme mekaniği.",
         "captionEn": "NC Codes — Interface View #2"
       },
       {
-        "src": "assets/projects/NC-Codes/03_nc_teams_otomatik_kadro_yonetimi.png",
+        "src": "",
         "caption": "NC - Teams Otomatik Kadro & Eşleştirme — Kabile üyelerini takımlara bölen, renk atayan ve kadro listesini yöneten motor.",
         "captionEn": "NC Codes — Interface View #3"
       },
       {
-        "src": "assets/projects/NC-Codes/04_labirent_ve_hiz_yarisi_modulu.png",
+        "src": "",
         "caption": "Labirent Yarışı & Hız Testi — Kontrol noktaları (checkpoints), kronometre ve peynir ödüllü yarış mini oyunu.",
         "captionEn": "NC Codes — Interface View #4"
       },
       {
-        "src": "assets/projects/NC-Codes/05_kabile_evi_yonetim_ve_cekirdek_komutlar.png",
+        "src": "",
         "caption": "Kabile Evi Yönetim & Çekirdek Komut Kütüphanesi — Sohbet üzerinden tetiklenen moderasyon, harita değiştirme ve VIP efekt komutları.",
         "captionEn": "NC Codes — Interface View #5"
       }
