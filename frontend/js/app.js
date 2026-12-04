@@ -1176,6 +1176,19 @@ document.addEventListener('DOMContentLoaded', () => {
     sections.forEach(sec => observer.observe(sec));
   }
 
+  // İnce spotlight kart kenar/yüzey ışığı (Vercel/Stripe tarzı)
+  function initSpotlightCards() {
+    const cards = document.querySelectorAll('.home-flagship-console, .showcase-card, .flagship-item');
+    cards.forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+      }, { passive: true });
+    });
+  }
+
   initApp();
   initHomeScrollReveal();
+  initSpotlightCards();
 });
