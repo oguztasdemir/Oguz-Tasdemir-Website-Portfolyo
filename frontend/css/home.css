@@ -1130,69 +1130,61 @@
 @keyframes blurToSharp {
   from {
     opacity: 0;
-    filter: blur(8px);
-    transform: scale(0.985);
+    transform: translate3d(0, 8px, 0);
   }
   to {
     opacity: 1;
-    filter: blur(0);
-    transform: scale(1);
+    transform: translate3d(0, 0, 0);
   }
 }
 
 @keyframes viewBlurIn {
   from {
     opacity: 0;
-    filter: blur(4px);
   }
   to {
     opacity: 1;
-    filter: blur(0);
   }
 }
 
-/* Smooth tab/view switching (no vertical jump) */
+/* Smooth tab/view switching (GPU-only, zero blur repaint) */
 .workspace-view.active {
-  animation: viewBlurIn 0.32s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation: viewBlurIn 0.22s ease-out both;
 }
 
-/* Choreographed hero blur-to-sharp entrance */
+/* Choreographed hero entrance (GPU-only) */
 .home-modern-hero > * {
   opacity: 0;
-  animation: blurToSharp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: blurToSharp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
-.home-modern-hero > *:nth-child(1) { animation-delay: 0.03s; }
-.home-modern-hero > *:nth-child(2) { animation-delay: 0.10s; }
-.home-modern-hero > *:nth-child(3) { animation-delay: 0.18s; }
-.home-modern-hero > *:nth-child(4) { animation-delay: 0.25s; }
+.home-modern-hero > *:nth-child(1) { animation-delay: 0.02s; }
+.home-modern-hero > *:nth-child(2) { animation-delay: 0.07s; }
+.home-modern-hero > *:nth-child(3) { animation-delay: 0.12s; }
+.home-modern-hero > *:nth-child(4) { animation-delay: 0.17s; }
 
-/* Flagship console items: blur-to-sharp */
+/* Flagship console items (GPU-only) */
 .flagship-item {
   position: relative;
   overflow: hidden;
   opacity: 0;
-  animation: blurToSharp 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-  transition: border-color 0.25s ease, background-color 0.25s ease;
+  animation: blurToSharp 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
 }
-.flagship-item:nth-child(1) { animation-delay: 0.14s; }
-.flagship-item:nth-child(2) { animation-delay: 0.21s; }
-.flagship-item:nth-child(3) { animation-delay: 0.28s; }
-.flagship-item:nth-child(4) { animation-delay: 0.35s; }
+.flagship-item:nth-child(1) { animation-delay: 0.08s; }
+.flagship-item:nth-child(2) { animation-delay: 0.13s; }
+.flagship-item:nth-child(3) { animation-delay: 0.18s; }
+.flagship-item:nth-child(4) { animation-delay: 0.23s; }
 
-/* Scroll-reveal sections below hero (blur-to-sharp, no bounce) */
+/* Scroll-reveal sections below hero (pure opacity + translate3d, 60fps) */
 .reveal-section {
   opacity: 0;
-  filter: blur(6px);
-  transform: scale(0.99);
-  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
-              filter 0.65s cubic-bezier(0.16, 1, 0.3, 1),
-              transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
-  will-change: opacity, filter, transform;
+  transform: translate3d(0, 12px, 0);
+  transition: opacity 0.38s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.38s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .reveal-section.is-visible {
   opacity: 1;
-  filter: blur(0);
-  transform: scale(1);
+  transform: translate3d(0, 0, 0);
 }
 
 /* Subtle Vercel/Stripe mouse-tracking spotlight on cards */
