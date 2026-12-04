@@ -1114,3 +1114,105 @@
   border: 1px solid rgba(255, 255, 255, 0.08) !important;
   box-shadow: none !important;
 }
+
+
+/* ==========================================================================
+   CALM MOTION, STAGGERED ENTRANCE & SCROLL-REVEAL POLISH
+   ========================================================================== */
+.home-canvas-viewport {
+  scroll-behavior: smooth;
+}
+
+.home-modern-stage {
+  gap: 52px;
+}
+
+@keyframes calmFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Smooth tab/view switching */
+.workspace-view.active {
+  animation: calmFadeUp 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Choreographed hero entrance */
+.home-modern-hero > * {
+  opacity: 0;
+  animation: calmFadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.home-modern-hero > *:nth-child(1) { animation-delay: 0.04s; }
+.home-modern-hero > *:nth-child(2) { animation-delay: 0.12s; }
+.home-modern-hero > *:nth-child(3) { animation-delay: 0.20s; }
+.home-modern-hero > *:nth-child(4) { animation-delay: 0.28s; }
+
+/* Staggered flagship console items */
+.flagship-item {
+  opacity: 0;
+  animation: calmFadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.22s ease,
+              background-color 0.22s ease;
+}
+.flagship-item:nth-child(1) { animation-delay: 0.18s; }
+.flagship-item:nth-child(2) { animation-delay: 0.26s; }
+.flagship-item:nth-child(3) { animation-delay: 0.34s; }
+.flagship-item:nth-child(4) { animation-delay: 0.42s; }
+
+/* CTA button micro-interactions */
+.home-primary-launch-btn .btn-arrow-icon {
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.home-primary-launch-btn:hover .btn-arrow-icon {
+  transform: translateX(4px);
+}
+.home-secondary-launch-btn {
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 0.2s ease,
+              border-color 0.2s ease;
+}
+.home-secondary-launch-btn:hover {
+  transform: translateY(-1px);
+}
+
+/* Scroll-reveal sections below hero */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Subtle card elevation on hover */
+.showcase-card,
+.home-flagship-console {
+  transition: border-color 0.25s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.showcase-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 255, 255, 0.18) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .workspace-view.active,
+  .home-modern-hero > *,
+  .flagship-item,
+  .reveal-section {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

@@ -1147,5 +1147,35 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  // Ana sayfa scroll-reveal animasyonları (IntersectionObserver)
+  function initHomeScrollReveal() {
+    const viewport = document.querySelector('.home-canvas-viewport');
+    const sections = document.querySelectorAll('.home-modern-stage > *:not(.home-hero-split)');
+    if (!sections.length) return;
+
+    sections.forEach(sec => sec.classList.add('reveal-section'));
+
+    if (!('IntersectionObserver' in window)) {
+      sections.forEach(sec => sec.classList.add('is-visible'));
+      return;
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      root: viewport || null,
+      threshold: 0.08,
+      rootMargin: '0px 0px -30px 0px'
+    });
+
+    sections.forEach(sec => observer.observe(sec));
+  }
+
   initApp();
+  initHomeScrollReveal();
 });
