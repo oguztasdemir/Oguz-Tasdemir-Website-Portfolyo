@@ -1188,7 +1188,53 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Yatay slider'larda akıcı tut-sürükle (drag-to-scroll) desteği
+  function initFluidCarousels() {
+    document.querySelectorAll('.home-horizontal-scroll-track').forEach(track => {
+      let isDown = false;
+      let startX = 0;
+      let scrollLeft = 0;
+      let moved = false;
+
+      track.addEventListener('mousedown', (e) => {
+        if (e.button !== 0) return;
+        isDown = true;
+        moved = false;
+        track.classList.add('is-dragging');
+        startX = e.pageX - track.offsetLeft;
+        scrollLeft = track.scrollLeft;
+      });
+
+      const stopDrag = () => {
+        if (!isDown) return;
+        isDown = false;
+        track.classList.remove('is-dragging');
+      };
+
+      track.addEventListener('mouseleave', stopDrag);
+      track.addEventListener('mouseup', stopDrag);
+
+      track.addEventListener('mousemove', (e) => {
+        if (!isDown) return;
+        const x = e.pageX - track.offsetLeft;
+        const walk = (x - startX) * 1.35;
+        if (Math.abs(walk) > 6) moved = true;
+        track.scrollLeft = scrollLeft - walk;
+      });
+
+      // Sürükleme sonrası yanlışlıkla karta tıklamayı engelle
+      track.addEventListener('click', (e) => {
+        if (moved) {
+          e.preventDefault();
+          e.stopPropagation();
+          moved = false;
+        }
+      }, true);
+    });
+  }
+
   initApp();
   initHomeScrollReveal();
   initSpotlightCards();
+  initFluidCarousels();
 });

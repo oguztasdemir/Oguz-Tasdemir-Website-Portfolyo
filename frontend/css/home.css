@@ -1257,3 +1257,140 @@
     transform: none !important;
   }
 }
+
+
+/* ==========================================================================
+   FLUID HORIZONTAL CAROUSEL & CLEAN SLIDER CARDS
+   ========================================================================== */
+.home-horizontal-scroll-track {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+  scroll-snap-type: x proximity;
+  scroll-behavior: smooth;
+  gap: 20px !important;
+  padding: 6px 40px 14px 4px !important;
+  cursor: grab;
+  -webkit-mask-image: linear-gradient(to right, #000 0%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(to right, #000 0%, #000 92%, transparent 100%);
+}
+
+.home-horizontal-scroll-track::-webkit-scrollbar {
+  display: none !important;
+  height: 0 !important;
+}
+
+.home-horizontal-scroll-track.is-dragging {
+  cursor: grabbing;
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+  user-select: none;
+}
+
+.home-project-slider-card {
+  scroll-snap-align: start;
+  flex: 0 0 340px !important;
+  min-width: 340px !important;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px !important;
+  border-radius: 14px !important;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.25s ease, transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s ease !important;
+}
+
+.home-project-slider-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+.slider-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.slider-card-badge {
+  white-space: nowrap !important;
+  flex-shrink: 0;
+  font-size: 0.7rem !important;
+  padding: 3px 9px !important;
+  border-radius: 999px !important;
+  line-height: 1.3 !important;
+}
+
+.slider-card-cat {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.74rem !important;
+  opacity: 0.72;
+}
+
+.slider-card-title {
+  font-size: 1rem !important;
+  line-height: 1.35 !important;
+  margin: 0 !important;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.slider-card-desc {
+  font-size: 0.84rem !important;
+  line-height: 1.5 !important;
+  margin: 0 !important;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+}
+
+.slider-card-metric {
+  font-size: 0.76rem !important;
+  padding: 8px 11px !important;
+  border-radius: 8px !important;
+  background: rgba(255, 255, 255, 0.03) !important;
+  border: 1px solid rgba(255, 255, 255, 0.07) !important;
+}
+
+/* Fix bottom row collision: tags cleanly on top, action aligned right */
+.slider-card-footer {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 10px !important;
+  padding-top: 10px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  margin-top: auto;
+}
+
+.slider-card-tags {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow: hidden;
+  gap: 6px;
+}
+
+.slider-card-tags span {
+  white-space: nowrap;
+  font-size: 0.7rem !important;
+  padding: 3px 8px !important;
+  border-radius: 6px !important;
+}
+
+.slider-card-action {
+  align-self: flex-end;
+  font-size: 0.78rem !important;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.home-project-slider-card:hover .slider-card-action {
+  transform: translateX(3px);
+}
